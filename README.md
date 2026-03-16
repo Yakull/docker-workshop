@@ -1,2 +1,2 @@
-# -docker-workshop
+# docker-workshop
 Workshop Codespaces
